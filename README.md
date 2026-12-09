@@ -53,3 +53,7 @@ From the client's Drive (Client Media). Captions name the project type and area 
 The hero and several sections use the high-resolution CW66 (Bath area) set; the
 Clifton and Bath folders only hold 800px copies, so those are used in grid tiles.
 Original full-size photos from the client would sharpen the gallery.
+
+## Deployment
+
+Vercel deploys `main` to production. The root URL rewrites to `landing.html`.
