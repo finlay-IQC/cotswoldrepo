@@ -9,7 +9,7 @@ Cotswolds and Bristol. Vanilla HTML, CSS and JS. No framework, no build step.
 ```
 /
   vercel.json        Rewrites / → /landing.html
-  landing.html       Landing page: sales copy, project photos, GHL form
+  landing.html       Landing page: hero, GHL form, sales copy, project photos
   thank-you.html     Confirmation: expect a call and a text (conversion event lives here)
   privacy.html       Privacy policy placeholder
   terms.html         Terms of service placeholder
@@ -24,8 +24,8 @@ Cotswolds and Bristol. Vanilla HTML, CSS and JS. No framework, no build step.
 
 ## Before launch — manual steps
 
-1. **GHL form embed.** In `landing.html`, replace the `.form-placeholder` div with the
-   Cotswold Construction GoHighLevel embed (data-height 745). Use this client's form ID only.
+1. **GHL form embed.** Installed directly under the hero (form u5XkRTVVmiGI0Ya3pJrg, "Cotswolds Form",
+   data-height 721).
 2. **GHL hidden fields.** Add Hidden fields with Query Keys `utm_source`, `utm_medium`,
    `utm_campaign`, `utm_content`, `utm_term`, `fbclid`, `gclid`, `ttclid`, `msclkid`.
    `script.js` appends stored values to the iframe src, so GHL fills them in.

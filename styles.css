@@ -337,11 +337,11 @@ ul, ol { margin: 0; padding: 0; }
 .form-section__intro .tel-line { margin-top: 24px; font-size: 16px; }
 .form-frame {
   background: var(--white); border-radius: 4px; padding: 8px;
-  min-height: 761px; /* 745px embed + padding: no layout shift */
+  min-height: 737px; /* 721px embed + padding: no layout shift */
 }
-.form-frame iframe { display: block; width: 100%; height: 745px; border: 0; border-radius: 8px; }
+.form-frame iframe { display: block; width: 100%; min-height: 721px; border: 0; border-radius: 8px; } /* GHL sets the live height; min-height stops layout shift */
 .form-placeholder {
-  height: 745px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  height: 721px; display: flex; flex-direction: column; justify-content: center; align-items: center;
   gap: 10px; text-align: center; padding: 32px;
   border: 2px dashed var(--stone-400); border-radius: 4px;
   background: var(--stone-50); color: var(--ink-soft); font-size: 15px;

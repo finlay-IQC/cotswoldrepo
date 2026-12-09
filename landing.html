@@ -52,6 +52,48 @@
   </header>
 
   <main>
+    <!-- ================= FORM (directly under the hero) ================= -->
+    <section class="section form-section on-dark" id="form" aria-labelledby="form-title">
+      <div class="wrap">
+        <div class="form-section__intro">
+          <p class="eyebrow">Free project consultation</p>
+          <h2 class="h2" id="form-title">Tell us about your project</h2>
+          <p class="lede">It takes under 2 minutes and there is no obligation.</p>
+          <p class="tel-line muted">Rather talk now? Call Dan on <a class="tel" href="tel:+447855848481">07855 848481</a></p>
+        </div>
+
+        <div class="form-frame">
+          <!-- Cotswold Construction GHL form ("Cotswolds Form").
+               UTM HIDDEN FIELDS: in the GHL form builder add Hidden fields with Query Keys
+               utm_source, utm_medium, utm_campaign, utm_content, utm_term, fbclid, gclid,
+               ttclid, msclkid. script.js appends stored values to this iframe's src.
+               REDIRECT: set the form's on-submit redirect to /thank-you.html.
+               Never fire the booked-call conversion on this page. -->
+          <iframe
+            src="https://api.leadconnectorhq.com/widget/form/u5XkRTVVmiGI0Ya3pJrg"
+            style="width:100%;height:100%;border:none;border-radius:8px"
+            id="inline-u5XkRTVVmiGI0Ya3pJrg"
+            data-layout="{'id':'INLINE'}"
+            data-trigger-type="alwaysShow"
+            data-trigger-value=""
+            data-activation-type="alwaysActivated"
+            data-activation-value=""
+            data-deactivation-type="neverDeactivate"
+            data-deactivation-value=""
+            data-form-name="Cotswolds Form"
+            data-height="721"
+            data-layout-iframe-id="inline-u5XkRTVVmiGI0Ya3pJrg"
+            data-form-id="u5XkRTVVmiGI0Ya3pJrg"
+            data-cookie-consent="true"
+            data-cookie-consent-provider="auto"
+            title="Cotswolds Form">
+          </iframe>
+          <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+        </div>
+      </div>
+    </section>
+
+
     <!-- ================= 2. PROOF STRIP (confirmed figures only) ================= -->
     <section class="figures" aria-label="Project figures">
       <div class="wrap">
@@ -254,47 +296,6 @@
             <summary>What areas do you cover?</summary>
             <p>Anywhere within about 30 miles of Berkeley, Gloucestershire. That covers the Cotswolds, Bristol, Bath and Cheltenham, as far as Hereford, Swindon, Wells and Newport.</p>
           </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= 10. FORM ================= -->
-    <section class="section form-section on-dark" id="form" aria-labelledby="form-title">
-      <div class="wrap">
-        <div class="form-section__intro">
-          <p class="eyebrow">Free project consultation</p>
-          <h2 class="h2" id="form-title">Tell us about your project</h2>
-          <p class="lede">It takes under 2 minutes and there is no obligation.</p>
-          <p class="tel-line muted">Rather talk now? Call Dan on <a class="tel" href="tel:+447855848481">07855 848481</a></p>
-        </div>
-
-        <div class="form-frame">
-          <!-- =====================================================================
-               GHL FORM EMBED — PASTE HERE (replace the placeholder div below)
-               Cotswold Construction's own GoHighLevel form only. Do NOT reuse any
-               other client's form ID. Expected format:
-
-               <iframe src="https://api.leadconnectorhq.com/widget/form/[FORM_ID]"
-                       style="width:100%;height:100%;border:none;border-radius:8px"
-                       id="inline-[FORM_ID]" data-height="745" ... loading="lazy"></iframe>
-               <script src="https://link.msgsndr.com/js/form_embed.js"></script>
-
-               UTM HIDDEN FIELDS: in the GHL form builder add Hidden fields with these
-               Query Keys: utm_source, utm_medium, utm_campaign, utm_content, utm_term,
-               fbclid, gclid, ttclid, msclkid. script.js appends the stored values to the
-               iframe src so GHL fills them in automatically.
-
-               REDIRECT: in GHL form settings, set "On submit" to redirect to
-               /thank-you.html (qualified leads).
-
-               LEAD EVENT: a lower-intent Lead event may fire on submit once tracking is
-               installed. Never fire the booked-call conversion on this page.
-               ===================================================================== -->
-          <div class="form-placeholder" role="note">
-            <strong>Cotswold Construction enquiry form</strong>
-            <span>Placeholder — paste the GoHighLevel form embed here.</span>
-            <code>data-height="745"</code>
-          </div>
         </div>
       </div>
     </section>
