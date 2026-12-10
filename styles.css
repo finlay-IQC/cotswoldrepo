@@ -159,7 +159,7 @@ ul, ol { margin: 0; padding: 0; }
   list-style: none; display: grid; grid-template-columns: 1fr; gap: 22px;
 }
 @media (min-width: 768px) {
-  .figures ul { grid-template-columns: repeat(3, 1fr); gap: 0; }
+  .figures ul { grid-template-columns: repeat(2, 1fr); gap: 0; max-width: 760px; margin: 0 auto; }
   .figures li + li { border-left: 1px solid rgba(246, 242, 235, 0.18); }
   .figures li { padding: 0 32px; }
 }

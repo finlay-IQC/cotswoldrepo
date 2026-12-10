@@ -1,7 +1,7 @@
 # Cotswold Construction — Paid Media Funnel
 
 Cold-traffic Meta Ads funnel for **Cotswold Construction & Development Ltd**: high-end
-refurbishments and extensions (projects from £300,000) across Gloucestershire, the
+refurbishments and extensions (average project around £1 million) across Gloucestershire, the
 Cotswolds and Bristol. Vanilla HTML, CSS and JS. No framework, no build step.
 
 ## File tree
