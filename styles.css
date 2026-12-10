@@ -452,3 +452,21 @@ ul, ol { margin: 0; padding: 0; }
 .footer--plain { padding-bottom: 44px; }
 .ty-gallery .tile figcaption { font-size: 13px; padding: 40px 14px 12px; }
 @media (min-width: 768px) { .ty-gallery .tile figcaption { font-size: 15px; padding: 56px 20px 18px; } }
+
+/* ---------- header: logo + contact ---------- */
+.hero__bar { align-items: flex-start; padding-top: 16px; }
+.logo { display: block; width: 128px; height: auto; }
+@media (min-width: 768px) { .logo { width: 168px; } }
+.contact { display: flex; align-items: center; gap: 10px; padding-top: 6px; }
+.contact__item {
+  display: inline-flex; align-items: center; gap: 8px;
+  color: var(--white); text-decoration: none; font-size: 15px; font-weight: 600;
+  min-height: 44px; padding: 0 4px;
+}
+.contact__item svg { width: 18px; height: 18px; flex: none; }
+.contact__item:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.contact__email { display: none; }
+@media (min-width: 900px) {
+  .contact { gap: 28px; }
+  .contact__email { display: inline; font-weight: 500; }
+}
